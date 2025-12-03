@@ -1,0 +1,10 @@
+^C:\USERS\DHRUV\CPP-MULTITHREADED-WEBSERVER\BUILD\CMAKEFILES\EFC00BF1F9D938237C777A45EB0301A0\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/Dhruv/cpp-multithreaded-webserver -BC:/Users/Dhruv/cpp-multithreaded-webserver/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/Dhruv/cpp-multithreaded-webserver/build/multiserver.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
